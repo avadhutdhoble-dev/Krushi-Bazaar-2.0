@@ -1,2 +1,4 @@
 # Krushi-Bazaar-2.0
-none
+<br>
+Krushi Bazaar Application.
+
